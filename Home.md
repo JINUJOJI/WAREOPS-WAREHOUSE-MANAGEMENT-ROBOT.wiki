@@ -11,7 +11,7 @@ It detects object size via QR code and places it in the correct rack location.
 - ESP32-CAM live video stream and QR decoding
 - Communication between Arduino and ESP32-CAM via Serial
 
-![System Diagram](images/system-diagram.png)
+![System Diagram](https://i.postimg.cc/ry9SpkHP/image.png)
 
 ## Quick Links
 - [Hardware Setup](Hardware-Setup)
